@@ -10,6 +10,31 @@ Honours Astrophysics capstone project exploring the spin period of the asynchron
 
 An asynchronous polar is a magnetic cataclysmic variable in which the spin of the accreting white dwarf and the binary orbital period are not synchronized. This project investigates periodic structure in X-ray light curves to constrain the spin period of X10 through numerical modelling and statistical analysis.
 
+## Peer-reviewed publication
+
+[![DOI](https://img.shields.io/badge/DOI-10.3847%2F1538--4357%2Faec3a6-2563EB?style=flat-square)](https://doi.org/10.3847/1538-4357/aec3a6)
+
+**[Determining the Spin and Orbital Period of the Asynchronous Cataclysmic Variable X10 in 47 Tucanae](https://doi.org/10.3847/1538-4357/aec3a6)**
+
+Daniel Mendoza-Fredes, Craig O. Heinke, **Matthew Lang**, and Asma Hattawi (2026). *The Astrophysical Journal*, **1013**, 152. Published December 10, 2026.
+
+This capstone project is related to a co-authored, peer-reviewed study of the magnetic cataclysmic variable X10. The study combined Lomb–Scargle periodogram analysis with modelling of X-ray emission from the white dwarf's accretion poles to investigate its rotational and orbital behaviour.
+
+### Published findings
+
+| Quantity | Result |
+| --- | ---: |
+| White dwarf spin period | 4.2683 hours |
+| Binary orbital period | 4.6779 hours |
+| Spin–orbit asynchronism | 8.8% |
+| Chandra observational exposure | 286 ks |
+
+The degree of asynchronism suggests that X10 could be evolving between the intermediate-polar and synchronized-polar regimes.
+
+[Read the open-access publication](https://doi.org/10.3847/1538-4357/aec3a6) · [arXiv preprint](https://arxiv.org/abs/2611.26880)
+
+The values above are findings of the collaborative publication. This repository contains my original capstone analysis scripts and is not presented as the complete reproducible codebase for the published study.
+
 ## Technical highlights
 
 - Parsing and processing astronomical time-series observations.
@@ -42,7 +67,7 @@ flowchart LR
 
 The project evaluates how periodic model predictions compare with measured X-ray count rates. Residual plots and chi-squared scans help assess the agreement between model and observations across candidate periods.
 
-<!-- Insert the verified best-fit period, uncertainty, and interpretation from your final capstone report. Add an actual light-curve fit or phase-folded plot with axis labels and a caption. Do not infer the final period from hardcoded trial parameters. -->
+<!-- Add an approved light-curve fit or phase-folded plot from your capstone work, with axis labels and a caption. If reproducing a publication figure, include its original attribution and DOI. -->
 
 ## Getting started
 
